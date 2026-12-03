@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAXYD — веб-разработчик Илья Лаксайд</title>
+<meta name="description" content="Портфолио веб-разработчика Ильи Лаксайда. Создаю современные сайты для бизнеса и частных проектов.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site">
+<header class="header" id="top">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="LAXYD">LAXYD</a>
+    <nav id="nav" class="nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a><a href="#about">Обо мне</a><a href="#projects">Проекты</a><a href="#skills">Навыки</a><a href="#contacts">Контакты</a>
+    </nav>
+    <a href="#contacts" class="btn btn-light hide-m">Обсудить проект</a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <p class="muted">Independent Web Developer</p>
+    <h1>Создаю сайты, которые представляют ваш бизнес</h1>
+    <p class="lead">Я Илья Лаксайд — веб-разработчик. Создаю современные сайты с продуманным дизайном, удобным интерфейсом и вниманием к деталям.</p>
+    <div class="actions"><a href="#projects" class="btn btn-light">Посмотреть проекты</a><a href="#contacts" class="btn btn-line">Связаться со мной</a></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap split">
+    <div class="reveal"><h2>Немного обо мне</h2>
+    <p class="lead">Меня зовут Илья, я начинающий веб-разработчик под брендом LAXYD. Создаю современные сайты для бизнеса и частных проектов. Для меня важны внешний вид, удобство и внимание к деталям.</p></div>
+    <ul class="principles reveal">
+      <li><b>Индивидуальный подход</b><span>Каждый проект начинается с вашей задачи.</span></li>
+      <li><b>Современный дизайн</b><span>Чистый внешний вид без лишнего.</span></li>
+      <li><b>Удобство использования</b><span>Сайт понятен с первого экрана.</span></li>
+      <li><b>Внимание к деталям</b><span>Отступы, типографика, состояния.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <h2 class="reveal">Проекты</h2>
+    <div id="filters" class="filters"></div>
+    <div id="grid" class="grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="wrap">
+    <h2 class="reveal">Навыки</h2>
+    <ul class="chips reveal"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Адаптивная вёрстка</li><li>UI/UX</li><li>Git</li><li>GitHub</li></ul>
+    <h3 class="sub reveal">Этапы работы</h3>
+    <ol class="steps">
+      <li class="reveal">Обсуждение задачи</li><li class="reveal">Планирование структуры</li><li class="reveal">Разработка сайта</li><li class="reveal">Запуск проекта</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="contacts">
+  <div class="wrap split">
+    <div class="reveal"><h2>Есть идея? Давайте обсудим</h2>
+    <p class="lead">Расскажите о своей задаче — обсудим детали и найдём подходящее решение.</p>
+    <p><a class="link" href="https://t.me/laxydcorp" target="_blank" rel="noopener">Telegram: @laxydcorp</a></p></div>
+    <form id="contactForm" class="form reveal" novalidate>
+      <label>Имя<input name="name" maxlength="60" autocomplete="name" required><small class="err"></small></label>
+      <label>Тип проекта
+        <select name="type" required><option value="">Выберите тип</option><option>Сайт-визитка</option><option>Лендинг</option><option>Портфолио</option><option>Интернет-магазин</option><option>Другое</option></select><small class="err"></small></label>
+      <label>Сообщение<textarea name="msg" rows="5" maxlength="1000" required></textarea><small class="err"></small></label>
+      <button class="btn btn-light" type="submit">Отправить через Telegram</button>
+      <p class="note">Telegram откроется с готовым текстом. Заявка не отправляется сама — нажмите «Отправить» в Telegram вручную.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="wrap bar">
+  <span>© 2026 LAXYD</span>
+  <a class="link" href="https://t.me/laxydcorp" target="_blank" rel="noopener">Telegram</a>
+  <button class="btn btn-line sm" id="toTop" type="button">Наверх</button>
+</div></footer>
+</div>
+
+<!-- ADMIN -->
+<div id="admin" hidden>
+  <div id="login" class="login" hidden>
+    <form id="loginForm" class="form card-form">
+      <h1 class="h-s">Вход в панель</h1>
+      <label>Логин<input name="login" autocomplete="username" required></label>
+      <label>Пароль<input name="pass" type="password" autocomplete="current-password" required></label>
+      <small class="err" id="loginErr"></small>
+      <button class="btn btn-light" type="submit">Войти</button>
+      <a class="link" href="#home">На сайт</a>
+      <p class="note">Это простая проверка в браузере, а не защита сервера. Не храните здесь конфиденциальные данные.</p>
+    </form>
+  </div>
+  <div id="panel" hidden>
+    <div class="wrap">
+      <div class="a-head">
+        <h1 class="h-s">Панель управления LAXYD</h1>
+        <div class="a-actions">
+          <button class="btn btn-light sm" id="addBtn">Добавить проект</button>
+          <button class="btn btn-line sm" id="exportBtn">Экспорт JSON</button>
+          <label class="btn btn-line sm file">Импорт JSON<input type="file" id="importFile" accept="application/json,.json" hidden></label>
+          <a class="btn btn-line sm" href="#home">На сайт</a>
+          <button class="btn btn-line sm" id="logoutBtn">Выйти</button>
+        </div>
+      </div>
+      <div class="stats"><div><b id="stAll">0</b><span>Всего проектов</span></div><div><b id="stPub">0</b><span>Опубликовано</span></div></div>
+      <div id="aList" class="a-list"></div>
+    </div>
+  </div>
+</div>
+
+<dialog id="editDlg" class="dlg">
+  <form id="projForm" class="form" novalidate>
+    <h2 class="h-s" id="dlgTitle">Новый проект</h2>
+    <label>Название<input name="title" maxlength="80" required></label>
+    <label>Краткое описание<input name="short" maxlength="160" required></label>
+    <label>Полное описание<textarea name="full" rows="4" maxlength="2000"></textarea></label>
+    <div class="row2">
+      <label>Категория<input name="category" maxlength="40" placeholder="Лендинг"></label>
+      <label>Технологии (через запятую)<input name="tech" maxlength="120" placeholder="HTML, CSS, JavaScript"></label>
+    </div>
+    <div class="row2">
+      <label>Ссылка на сайт<input name="url" type="url" placeholder="https://"></label>
+      <label>Ссылка на GitHub<input name="github" type="url" placeholder="https://github.com/"></label>
+    </div>
+    <label>Ссылка на изображение<input name="imgUrl" type="url" placeholder="https://"></label>
+    <label>…или загрузить изображение (до 1,5 МБ)<input name="imgFile" type="file" accept="image/png,image/jpeg,image/webp"></label>
+    <div class="preview" id="preview">Предпросмотр изображения</div>
+    <div class="row2">
+      <label>Статус<select name="status"><option value="published">Опубликован</option><option value="draft">Черновик</option></select></label>
+      <label>Порядок (меньше — выше)<input name="order" type="number" min="0" step="1" value="0"></label>
+    </div>
+    <small class="err" id="projErr"></small>
+    <div class="actions"><button class="btn btn-light" type="submit">Сохранить</button><button class="btn btn-line" type="button" data-close>Отмена</button></div>
+  </form>
+</dialog>
+
+<dialog id="viewDlg" class="dlg"><div id="viewBody"></div><div class="actions"><button class="btn btn-line" data-close>Закрыть</button></div></dialog>
+<dialog id="confirmDlg" class="dlg small"><p id="confirmText"></p><div class="actions"><button class="btn btn-light" id="confirmOk">Удалить</button><button class="btn btn-line" data-close>Отмена</button></div></dialog>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
